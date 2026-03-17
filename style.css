@@ -1,0 +1,127 @@
+body {
+    background-color: #0F172A;
+}
+
+.main-body {
+    background-color: #1e293b;
+    height: 480px;
+    width: 440px;
+    border: 5px solid #94a3b8;
+    border-radius: 50px;
+    margin-left: 420px;
+    margin-top: 50px;
+}
+.full-screen{
+    background-color: #0B1320;
+    color: #E2E8F0;
+    height: 100px;
+    width: 380px;
+    margin: 20px auto;
+    border-radius: 40px;
+    text-align: right;
+    font-size: 30px;
+    padding-right: 20px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+.box{
+    background-color: #e2e8f0;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 20px;
+    margin-top: 0px;
+    text-align: center;
+    font-size: 30px;
+    color: #0f172a;
+    border: none;
+}
+
+.middle{
+    margin-left: 20px;
+}
+
+.border{
+    border: 2px solid yellow;
+}
+.numbers{
+    height: 300px;
+    width: 300px;
+}
+
+.number-store{
+    height: 320px;
+    width: 440px;
+}
+
+.sign-store{
+    height: 380px;
+    width: 100px;
+}
+
+.operator{
+    background-color: #F59E0B;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 20px;
+    margin-top: 0px;
+    text-align: center;
+    font-size: 30px;
+    color: #ffffff;
+    border: none;
+}
+.equal{
+ background-color: #22c55e;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 20px;
+    margin-top: 0px;
+    text-align: center;
+    font-size: 30px;
+    color: #ffffff;
+    border: none;
+}
+.clear{
+    background-color: rgb(237, 27, 27);
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 20px;
+    margin-top: 0px;
+    text-align: center;
+    font-size: 30px;
+    color: #ffffff;
+    border: none;
+}
+.review{
+    height: 80px;
+    width: 360px;
+}
+
+.screen{
+    height: 100px;
+    width: 400px;
+    text-align: center;
+    padding-left: 75px ;
+}
+
+.delete{
+   background-color: #0B1320;
+    height: 119px;
+    width: 5px;
+    margin: 20px;
+    margin-top: 0px;
+    text-align: center;
+    font-size: 30px;
+    color: #ffffff;
+    border: none;
+}
